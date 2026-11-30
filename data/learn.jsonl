@@ -2805,3 +2805,26 @@
 {"sl":"tako se zdi","ru":"так кажется","cat":"phrase","level":3}
 {"sl":"nima denarja","ru":"у него нет денег","cat":"phrase","level":3}
 {"sl":"upreti se skušnjavi","ru":"устоять перед соблазном","cat":"phrase","level":3}
+{"sl":"očiščen","ru":"очищенный","cat":"adj","level":2}
+{"sl":"iti ven","ru":"выйти, пойти на улицу","cat":"phrase","level":3}
+{"sl":"bunda","ru":"куртка","cat":"thing","g":"ž","level":2}
+{"sl":"vsako zimo","ru":"каждую зиму","cat":"phrase","level":3}
+{"sl":"cev","ru":"труба, трубка, шланг","cat":"thing","g":"ž","level":2}
+{"sl":"hkrati","ru":"одновременно","cat":"adverb","level":2}
+{"sl":"humor","ru":"юмор","cat":"info","g":"m","level":2}
+{"sl":"osrednji","ru":"центральный","cat":"adj","level":2}
+{"sl":"biti ključnega pomena","ru":"иметь ключевое значение","cat":"phrase","level":3}
+{"sl":"biti osrednjega pomena","ru":"иметь центральное значение","cat":"phrase","level":3}
+{"sl":"biti na varnem","ru":"быть в безопасности","cat":"phrase","level":3}
+{"sl":"obljuba","ru":"обещание","cat":"info","g":"ž","level":2}
+{"sl":"pritegniti pozornost","ru":"привлечь внимание","cat":"phrase","level":3}
+{"sl":"namen","ru":"цель, намерение","cat":"info","g":"m","level":2}
+{"sl":"junak","ru":"герой","cat":"people","g":"m","level":2}
+{"sl":"junakinja","ru":"героиня","cat":"people","g":"ž","level":2}
+{"sl":"beljak","ru":"белок (яичный)","cat":"food","g":"m","level":2}
+{"sl":"rumenjak","ru":"желток","cat":"food","g":"m","level":2}
+{"sl":"strip","ru":"комикс","cat":"thing","g":"m","level":2}
+{"sl":"komični strip","ru":"комикс (юмористический)","cat":"phrase","g":"m","level":3}
+{"sl":"komičen","ru":"комичный, смешной","cat":"adj","level":2}
+{"sl":"se je boji","ru":"он(а) её боится","cat":"phrase","level":3}
+{"sl":"bistvo","ru":"суть, сущность","cat":"info","g":"s","level":2}
