@@ -2828,3 +2828,30 @@
 {"sl":"komičen","ru":"комичный, смешной","cat":"adj","level":2}
 {"sl":"se je boji","ru":"он(а) её боится","cat":"phrase","level":3}
 {"sl":"bistvo","ru":"суть, сущность","cat":"info","g":"s","level":2}
+{"sl":"božični","ru":"рождественский","cat":"adj","level":2}
+{"sl":"sejem","ru":"ярмарка","cat":"shop","g":"m","level":2}
+{"sl":"božični sejem","ru":"рождественская ярмарка","cat":"phrase","g":"m","level":3}
+{"sl":"na božičnem sejmu","ru":"на рождественской ярмарке","cat":"phrase","level":3}
+{"sl":"na sejmu","ru":"на ярмарке","cat":"phrase","level":3}
+{"sl":"bistveno","ru":"существенно, главное","cat":"adverb","level":2}
+{"sl":"šotor","ru":"палатка, шатёр","cat":"thing","g":"m","level":2}
+{"sl":"slovanski","ru":"славянский","cat":"adj","level":2}
+{"sl":"gaben","ru":"мерзкий, противный","cat":"adj","level":2}
+{"sl":"vidik","ru":"аспект, точка зрения","cat":"info","g":"m","level":2}
+{"sl":"prevara","ru":"обман, мошенничество","cat":"info","g":"ž","level":2}
+{"sl":"ni mogel priti","ru":"он не смог прийти","cat":"phrase","level":3}
+{"sl":"ne bom imela časa v torek","ru":"у меня не будет времени во вторник","cat":"phrase","level":3}
+{"sl":"imeti čas","ru":"иметь время","cat":"phrase","level":3}
+{"sl":"dovoljenje","ru":"разрешение","cat":"info","g":"s","level":2}
+{"sl":"dovoljenje za prebivanje","ru":"вид на жительство, разрешение на проживание","cat":"phrase","g":"s","level":3}
+{"sl":"dovoljenje za začasno prebivanje","ru":"разрешение на временное проживание","cat":"phrase","g":"s","level":3}
+{"sl":"kegljanje","ru":"кегельбан, боулинг","cat":"sport","g":"s","level":2}
+{"sl":"starec","ru":"старик","cat":"people","g":"m","level":2}
+{"sl":"biti prav","ru":"быть правильным, ладно (je prav)","cat":"phrase","level":3}
+{"sl":"zamuda","ru":"опоздание, задержка","cat":"info","g":"ž","level":2}
+{"sl":"prosti dan","ru":"выходной день","cat":"time","g":"m","level":3}
+{"sl":"veliko prostih dni","ru":"много выходных","cat":"phrase","level":3}
+{"sl":"štiri ure","ru":"четыре часа","cat":"phrase","level":3}
+{"sl":"vse ti gre na živce","ru":"тебя всё раздражает","cat":"phrase","level":3}
+{"sl":"biti razočaran nad","ru":"быть разочарованным в (+ тв.)","cat":"phrase","level":3}
+{"sl":"celo","ru":"даже","cat":"adverb","level":2}
