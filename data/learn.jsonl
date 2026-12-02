@@ -2855,3 +2855,26 @@
 {"sl":"vse ti gre na živce","ru":"тебя всё раздражает","cat":"phrase","level":3}
 {"sl":"biti razočaran nad","ru":"быть разочарованным в (+ тв.)","cat":"phrase","level":3}
 {"sl":"celo","ru":"даже","cat":"adverb","level":2}
+{"sl":"gneča","ru":"давка, толпа, очередь","cat":"info","g":"ž","level":2}
+{"sl":"spletna trgovina","ru":"интернет-магазин","cat":"shop","g":"ž","level":3}
+{"sl":"spletna košarica","ru":"корзина в интернет-магазине","cat":"phrase","g":"ž","level":3}
+{"sl":"košarica","ru":"корзинка","cat":"thing","g":"ž","level":2}
+{"sl":"nadpovprečno","ru":"выше среднего","cat":"adverb","level":2}
+{"sl":"urbano območje","ru":"городская местность","cat":"phrase","g":"s","level":3}
+{"sl":"območje","ru":"область, зона, территория","cat":"info","g":"s","level":2}
+{"sl":"tiskovni predstavnik","ru":"пресс-секретарь","cat":"job","g":"m","level":3}
+{"sl":"predstavnik","ru":"представитель","cat":"people","g":"m","level":2}
+{"sl":"bela tehnika","ru":"крупная бытовая техника","cat":"phrase","g":"ž","level":3}
+{"sl":"klimatska naprava","ru":"кондиционер","cat":"home","g":"ž","level":3}
+{"sl":"družabna igra","ru":"настольная игра","cat":"thing","g":"ž","level":3}
+{"sl":"družabne igre","ru":"настольные игры","cat":"phrase","level":3}
+{"sl":"plačilo po povzetju","ru":"оплата наложенным платежом","cat":"phrase","g":"s","level":3}
+{"sl":"zloraba","ru":"злоупотребление, мошенничество","cat":"info","g":"ž","level":2}
+{"sl":"oškodovan","ru":"пострадавший, понёсший ущерб","cat":"adj","level":2}
+{"sl":"zaupati komu","ru":"доверять кому-то (+ дат.)","cat":"phrase","level":3}
+{"sl":"itak","ru":"и так понятно, конечно, всё равно (разг.)","cat":"phrase","level":2}
+{"sl":"Itak, da pridem!","ru":"Конечно, приду!","cat":"phrase","level":3}
+{"sl":"Zrihtal sem karte za koncert.","ru":"Я раздобыл билеты на концерт.","cat":"phrase","level":3}
+{"sl":"V novem mestu se hitro znajdem.","ru":"В новом городе я быстро осваиваюсь.","cat":"phrase","level":3}
+{"sl":"pustolovščina","ru":"приключение","cat":"info","g":"ž","level":2}
+{"sl":"Potovanje je bilo prava pustolovščina.","ru":"Поездка была настоящим приключением.","cat":"phrase","level":3}
